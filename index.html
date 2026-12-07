@@ -86,6 +86,16 @@
     .friend-qr { text-align: center; flex: none; }
     .friend-qr img { width: 7.5rem; height: 7.5rem; display: block; margin: 0 auto; image-rendering: pixelated; border-radius: 6px; }
     .friend-qr span { font-size: 0.8rem; color: var(--muted); }
+    #friend { scroll-margin-top: 0.75rem; }
+    .fc-actions { text-align: center; margin: 0.5rem 0 0.2rem; }
+    .copy-code { background: var(--red); color: #fff; min-width: 8.5rem; }
+    .fc-copy-status { margin: 0.3rem 0 0; min-height: 1.2em; font-size: 0.9rem; font-weight: 700; color: var(--green); }
+    #friend.flash { animation: friend-flash 2.4s ease-out; }
+    @keyframes friend-flash {
+      0%, 25% { box-shadow: 0 0 0 4px var(--yellow), 0 0 18px 6px rgba(255, 204, 0, 0.55); }
+      100% { box-shadow: var(--shadow); }
+    }
+    @media (prefers-reduced-motion: reduce) { #friend.flash { animation: none; box-shadow: 0 0 0 4px var(--yellow); } }
     .hint { font-size: 0.9rem; color: var(--muted); margin: 0.6rem 0 0; }
 
     /* Controls */
@@ -197,8 +207,12 @@
         </div>
       </div>
       <p class="fc" id="friend-code"></p>
+      <div class="fc-actions">
+        <button type="button" class="share-btn copy-code" id="copy-friend">Copy code</button>
+        <p class="fc-copy-status" id="fc-copy-status" aria-live="polite"></p>
+      </div>
       <div class="friend-qr-row">
-        <div class="friend-qr"><img src="images/friend-qr.png" alt="QR code showing my friend code" width="160" height="160"><span>Scan to see my code</span></div>
+        <div class="friend-qr"><img src="images/friend-qr.png" alt="QR code that opens my friend code on this page" width="160" height="160"><span>Scan to get my friend code</span></div>
         <p class="hint">On your Switch or Switch 2, open your user page, choose Add Friend, then Search with Friend Code, and type in the code.</p>
       </div>
     </section>
@@ -265,7 +279,7 @@
     </section>
 
     <footer>
-      <p>Last updated 25 November 2026</p>
+      <p>Last updated 7 December 2026</p>
       <div class="share">
         <img src="qr.png" alt="QR code for this page" width="110" height="110" loading="lazy">
         <p>Scan to share this page</p>
@@ -286,8 +300,10 @@
   <script>
   /* ================= COLLECTION DATA (single source of truth) =================
      To update the page, edit only this block:
-     - FRIEND_CODE / GAMER_NAME: shown in the "Add me as a friend" box.
-       After changing FRIEND_CODE, regenerate images/friend-qr.png with: python tools/make_qr.py (kept outside the site folder).
+     - FRIEND_CODE / GAMER_NAME: shown in the "Add me as a friend" box (id="friend").
+       images/friend-qr.png links to this page's #friend box, not the code itself
+       (phone cameras read "SW 1144" as a flight number). Regenerate with
+       python tools/make_qr.py (kept outside the site folder).
      - games: each game has a "completed" true/false, "format" (physical/digital),
        "platform" (Switch / Switch 2), "firstParty", "switch2Upgrade"
        ("edition" = paid Switch 2 Edition available, "free" = free Switch 2 update).
@@ -303,7 +319,7 @@
      - On every publish, bump SITE_VERSION and version.json to the same new value
        so the iPhone Home Screen app picks up the new page.
   ============================================================================ */
-  var SITE_VERSION = "2026-11-25-2";
+  var SITE_VERSION = "2026-12-07-1";
   var PAGE_URL = "https://kk544nmsbt-sudo.github.io/nintendo-games/";
   var FRIEND_CODE = "SW-1144-5258-9613";
   var GAMER_NAME = "Uglybob";
@@ -1427,6 +1443,53 @@
 
     document.getElementById('friend-code').textContent = FRIEND_CODE;
     document.getElementById('gamer-name').textContent = GAMER_NAME;
+
+    /* Copy the friend code */
+    (function () {
+      var btn = document.getElementById('copy-friend');
+      var status = document.getElementById('fc-copy-status');
+      if (!btn) return;
+      function copied() {
+        btn.textContent = 'Copied';
+        if (status) status.textContent = '';
+        setTimeout(function () { btn.textContent = 'Copy code'; }, 2000);
+      }
+      function fallback() {
+        try {
+          var t = document.createElement('textarea');
+          t.value = FRIEND_CODE; t.setAttribute('readonly', '');
+          t.style.position = 'fixed'; t.style.left = '-9999px';
+          document.body.appendChild(t); t.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(t);
+          if (ok) { copied(); return; }
+        } catch (e) {}
+        if (status) status.textContent = 'Press and hold the code above to copy it.';
+      }
+      btn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(FRIEND_CODE).then(copied).catch(fallback);
+        } else {
+          fallback();
+        }
+      });
+    })();
+
+    /* Opened via the friend-code QR (#friend): scroll to the friend box and flash it */
+    (function () {
+      function showFriend() {
+        if (location.hash !== '#friend') return;
+        var box = document.getElementById('friend');
+        if (!box) return;
+        box.scrollIntoView({ behavior: 'auto', block: 'start' });
+        box.classList.remove('flash');
+        void box.offsetWidth;
+        box.classList.add('flash');
+        setTimeout(function () { box.classList.remove('flash'); }, 2600);
+      }
+      window.addEventListener('load', function () { setTimeout(showFriend, 50); });
+      window.addEventListener('hashchange', showFriend);
+    })();
 
     function sortKey(t) { return t.replace(/^The\s+/i, '').toLowerCase(); }
     function byTitle(a, b) { return sortKey(a.title).localeCompare(sortKey(b.title), 'en-GB'); }
