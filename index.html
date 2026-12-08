@@ -280,7 +280,7 @@
 
     <section class="panel" id="notowned">
       <div class="panel-head"><img src="images/characters/pikachu.webp" alt="" width="240" height="240"><h2>Not owned yet</h2><span class="count" data-count="notowned"></span></div>
-      <p class="hint intro">Every Nintendo-published Switch and Switch 2 game sold on a physical game card in the UK that I don't own yet. Switch 2 Editions of games I already have, and games not out yet, are left out.</p>
+      <p class="hint intro">Every Switch and Switch 2 game made by Nintendo (including its own studios and close partners such as HAL, Intelligent Systems, Camelot and Monolith Soft, and the Pokémon series) that is sold on a physical game card in the UK and that I don't own yet. Games Nintendo only published, Switch 2 Editions of games I already have, and games not out yet, are left out.</p>
       <div data-list="notowned"></div>
     </section>
 
@@ -318,8 +318,9 @@
      - hardware: consoles and accessories with a "value" (the in-box Switch 2 dock
        is included in the console figure; the second dock is valued on its own).
      - preorders: move a game into "games" (format physical/digital) once it arrives.
-     - notowned: the "Not owned yet" section under the wish list: every Nintendo-published
-       Switch / Switch 2 game sold on a physical game card in the UK that Rich does not own.
+     - notowned: the "Not owned yet" section under the wish list: every Switch / Switch 2 game
+       MADE by Nintendo (its own studios and close partners, and the Pokémon series) sold on a
+       physical game card in the UK that Rich does not own. Games Nintendo only published are left out.
        Same shape as a wish-list item plus "year" and "notes" ("Released 2019"). Remove an entry
        when Rich buys it (and add it to "games"). Mirrors the "Not owned (first-party)" sheet tab.
      - wishlist: add objects like
@@ -329,7 +330,7 @@
      - On every publish, bump SITE_VERSION and version.json to the same new value
        so the iPhone Home Screen app picks up the new page.
   ============================================================================ */
-  var SITE_VERSION = "2026-12-08-1";
+  var SITE_VERSION = "2026-12-08-2";
   var PAGE_URL = "https://kk544nmsbt-sudo.github.io/nintendo-games/";
   var FRIEND_CODE = "SW-1144-5258-9613";
   var GAMER_NAME = "Uglybob";
@@ -1434,18 +1435,6 @@
    "notes": "Released 2026"
   },
   {
-   "id": "another-code-recollection",
-   "title": "Another Code: Recollection",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/another-code-recollection.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Another-Code-Recollection-2439372.html",
-   "coverType": "box",
-   "year": 2024,
-   "notes": "Released 2024"
-  },
-  {
    "id": "arms",
    "title": "ARMS",
    "platform": "Switch",
@@ -1458,54 +1447,6 @@
    "notes": "Released 2017"
   },
   {
-   "id": "astral-chain",
-   "title": "ASTRAL CHAIN",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/astral-chain.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/ASTRAL-CHAIN--1513766.html",
-   "coverType": "box",
-   "year": 2019,
-   "notes": "Released 2019"
-  },
-  {
-   "id": "bayonetta-2",
-   "title": "Bayonetta 2",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/bayonetta-2.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Bayonetta-2-1313750.html",
-   "coverType": "box",
-   "year": 2018,
-   "notes": "Released 2018"
-  },
-  {
-   "id": "bayonetta-3",
-   "title": "Bayonetta 3",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/bayonetta-3.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Bayonetta-3-2045649.html",
-   "coverType": "box",
-   "year": 2022,
-   "notes": "Released 2022"
-  },
-  {
-   "id": "bayonetta-origins-cereza-and-the-lost-demon",
-   "title": "Bayonetta Origins: Cereza and the Lost Demon",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/bayonetta-origins-cereza-and-the-lost-demon.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Bayonetta-Origins-Cereza-and-the-Lost-Demon-2311253.html",
-   "coverType": "box",
-   "year": 2023,
-   "notes": "Released 2023"
-  },
-  {
    "id": "big-brain-academy-brain-vs-brain",
    "title": "Big Brain Academy: Brain vs. Brain",
    "platform": "Switch",
@@ -1513,42 +1454,6 @@
    "firstParty": true,
    "cover": "images/covers/big-brain-academy-brain-vs-brain.webp",
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Big-Brain-Academy-Brain-vs-Brain-2034538.html",
-   "coverType": "box",
-   "year": 2021,
-   "notes": "Released 2021"
-  },
-  {
-   "id": "bravely-default-ii",
-   "title": "BRAVELY DEFAULT II",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/bravely-default-ii.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/BRAVELY-DEFAULT-II-1698006.html",
-   "coverType": "box",
-   "year": 2021,
-   "notes": "Released 2021"
-  },
-  {
-   "id": "daemon-x-machina",
-   "title": "DAEMON X MACHINA",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/daemon-x-machina.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DAEMON-X-MACHINA-1388304.html",
-   "coverType": "box",
-   "year": 2019,
-   "notes": "Released 2019"
-  },
-  {
-   "id": "dc-super-hero-girls-teen-power",
-   "title": "DC Super Hero Girls: Teen Power",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/dc-super-hero-girls-teen-power.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DC-Super-Hero-Girls-Teen-Power-1923770.html",
    "coverType": "box",
    "year": 2021,
    "notes": "Released 2021"
@@ -1590,30 +1495,6 @@
    "notes": "Released 2020"
   },
   {
-   "id": "dragon-quest-builders",
-   "title": "Dragon Quest Builders",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/dragon-quest-builders.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Dragon-Quest-Builders-1280380.html",
-   "coverType": "box",
-   "year": 2018,
-   "notes": "Released 2018"
-  },
-  {
-   "id": "dragon-quest-builders-2",
-   "title": "DRAGON QUEST BUILDERS 2",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/dragon-quest-builders-2.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DRAGON-QUEST-BUILDERS-2-1514364.html",
-   "coverType": "box",
-   "year": 2019,
-   "notes": "Released 2019"
-  },
-  {
    "id": "emio-the-smiling-man-famicom-detective-club",
    "title": "Emio – The Smiling Man: Famicom Detective Club",
    "platform": "Switch",
@@ -1621,18 +1502,6 @@
    "firstParty": true,
    "cover": "images/covers/emio-the-smiling-man-famicom-detective-club.webp",
    "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Emio-The-Smiling-Man-Famicom-Detective-Club-2615498.html",
-   "coverType": "box",
-   "year": 2024,
-   "notes": "Released 2024"
-  },
-  {
-   "id": "endless-ocean-luminous",
-   "title": "Endless Ocean Luminous",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/endless-ocean-luminous.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Endless-Ocean-Luminous-2523941.html",
    "coverType": "box",
    "year": 2024,
    "notes": "Released 2024"
@@ -1662,30 +1531,6 @@
    "notes": "Released 2023"
   },
   {
-   "id": "fire-emblem-warriors",
-   "title": "Fire Emblem Warriors",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/fire-emblem-warriors.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fire-Emblem-Warriors-1175315.html",
-   "coverType": "box",
-   "year": 2017,
-   "notes": "Released 2017"
-  },
-  {
-   "id": "fire-emblem-warriors-three-hopes",
-   "title": "Fire Emblem Warriors: Three Hopes",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/fire-emblem-warriors-three-hopes.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fire-Emblem-Warriors-Three-Hopes-2169456.html",
-   "coverType": "box",
-   "year": 2022,
-   "notes": "Released 2022"
-  },
-  {
    "id": "fire-emblem-fortune-s-weave-s2",
    "title": "Fire Emblem: Fortune's Weave",
    "platform": "Switch 2",
@@ -1710,54 +1555,6 @@
    "notes": "Released 2019"
   },
   {
-   "id": "fitness-boxing",
-   "title": "Fitness Boxing",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/fitness-boxing.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html",
-   "coverType": "box",
-   "year": 2018,
-   "notes": "Released 2018"
-  },
-  {
-   "id": "fitness-boxing-2-rhythm-exercise",
-   "title": "Fitness Boxing 2: Rhythm & Exercise",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/fitness-boxing-2-rhythm-and-exercise.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-2-Rhythm-Exercise-1843189.html",
-   "coverType": "box",
-   "year": 2020,
-   "notes": "Released 2020"
-  },
-  {
-   "id": "fitness-boxing-3-your-personal-trainer",
-   "title": "Fitness Boxing 3: Your Personal Trainer",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/fitness-boxing-3-your-personal-trainer.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-3-Your-Personal-Trainer-2682458.html",
-   "coverType": "art",
-   "year": 2024,
-   "notes": "Released 2024"
-  },
-  {
-   "id": "fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition-s2",
-   "title": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition",
-   "platform": "Switch 2",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edi.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Fitness-Boxing-3-Your-Personal-Trainer-Nintendo-Switch-2-Edition-3106427.html",
-   "coverType": "art",
-   "year": 2026,
-   "notes": "Released 2026"
-  },
-  {
    "id": "game-builder-garage",
    "title": "Game Builder Garage",
    "platform": "Switch",
@@ -1768,54 +1565,6 @@
    "coverType": "box",
    "year": 2021,
    "notes": "Released 2021"
-  },
-  {
-   "id": "go-vacation",
-   "title": "GO VACATION",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/go-vacation.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/GO-VACATION-1381935.html",
-   "coverType": "box",
-   "year": 2018,
-   "notes": "Released 2018"
-  },
-  {
-   "id": "hyrule-warriors-age-of-calamity",
-   "title": "Hyrule Warriors: Age of Calamity",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/hyrule-warriors-age-of-calamity.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Hyrule-Warriors-Age-of-Calamity-1838129.html",
-   "coverType": "box",
-   "year": 2020,
-   "notes": "Released 2020"
-  },
-  {
-   "id": "hyrule-warriors-age-of-imprisonment-s2",
-   "title": "Hyrule Warriors: Age of Imprisonment",
-   "platform": "Switch 2",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/hyrule-warriors-age-of-imprisonment-s2.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Hyrule-Warriors-Age-of-Imprisonment-2789659.html",
-   "coverType": "art",
-   "year": 2025,
-   "notes": "Released 2025"
-  },
-  {
-   "id": "hyrule-warriors-definitive-edition",
-   "title": "Hyrule Warriors: Definitive Edition",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/hyrule-warriors-definitive-edition.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Hyrule-Warriors-Definitive-Edition-1325999.html",
-   "coverType": "box",
-   "year": 2018,
-   "notes": "Released 2018"
   },
   {
    "id": "kirby-air-riders-s2",
@@ -1876,18 +1625,6 @@
    "coverType": "box",
    "year": 2021,
    "notes": "Released 2021"
-  },
-  {
-   "id": "live-a-live",
-   "title": "LIVE A LIVE",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/live-a-live.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/LIVE-A-LIVE-2168010.html",
-   "coverType": "box",
-   "year": 2022,
-   "notes": "Released 2022"
   },
   {
    "id": "luigi-s-mansion-2-hd",
@@ -1962,18 +1699,6 @@
    "notes": "Released 2026"
   },
   {
-   "id": "marvel-ultimate-alliance-3-the-black-order",
-   "title": "MARVEL ULTIMATE ALLIANCE 3: The Black Order",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/marvel-ultimate-alliance-3-the-black-order.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/MARVEL-ULTIMATE-ALLIANCE-3-The-Black-Order-1483148.html",
-   "coverType": "box",
-   "year": 2019,
-   "notes": "Released 2019"
-  },
-  {
    "id": "miitopia",
    "title": "Miitopia",
    "platform": "Switch",
@@ -2032,18 +1757,6 @@
    "coverType": "box",
    "year": 2023,
    "notes": "Released 2023"
-  },
-  {
-   "id": "pokk-n-tournament-dx",
-   "title": "Pokkén Tournament DX",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/pokken-tournament-dx.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Pokken-Tournament-DX-1231536.html",
-   "coverType": "box",
-   "year": 2017,
-   "notes": "Released 2017"
   },
   {
    "id": "pok-mon-brilliant-diamond",
@@ -2226,30 +1939,6 @@
    "notes": "Released 2019"
   },
   {
-   "id": "shin-megami-tensei-v",
-   "title": "Shin Megami Tensei V",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/shin-megami-tensei-v.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Shin-Megami-Tensei-V-1987419.html",
-   "coverType": "box",
-   "year": 2021,
-   "notes": "Released 2021"
-  },
-  {
-   "id": "snipperclips-cut-it-out-together",
-   "title": "Snipperclips – Cut it out, together!",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/snipperclips-cut-it-out-together.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Snipperclips-Cut-it-out-together--1173331.html",
-   "coverType": "art",
-   "year": 2017,
-   "notes": "Released 2017"
-  },
-  {
    "id": "splatoon-2",
    "title": "Splatoon 2",
    "platform": "Switch",
@@ -2298,42 +1987,6 @@
    "notes": "Released 2023"
   },
   {
-   "id": "sushi-striker-the-way-of-sushido",
-   "title": "Sushi Striker: The Way of Sushido",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/sushi-striker-the-way-of-sushido.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Sushi-Striker-The-Way-of-Sushido-1347617.html",
-   "coverType": "box",
-   "year": 2018,
-   "notes": "Released 2018"
-  },
-  {
-   "id": "tetris-99",
-   "title": "TETRIS 99",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/tetris-99.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/TETRIS-99-1505396.html",
-   "coverType": "box",
-   "year": 2019,
-   "notes": "Released 2019"
-  },
-  {
-   "id": "tokyo-mirage-sessions-fe-encore",
-   "title": "Tokyo Mirage Sessions ♯FE Encore",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/tokyo-mirage-sessions-fe-encore.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Tokyo-Mirage-Sessions-FE-Encore-1633056.html",
-   "coverType": "box",
-   "year": 2020,
-   "notes": "Released 2020"
-  },
-  {
    "id": "tomodachi-life-living-the-dream",
    "title": "Tomodachi Life: Living the Dream",
    "platform": "Switch",
@@ -2368,18 +2021,6 @@
    "coverType": "box",
    "year": 2023,
    "notes": "Released 2023"
-  },
-  {
-   "id": "the-world-ends-with-you-final-remix",
-   "title": "The World Ends with You: Final Remix",
-   "platform": "Switch",
-   "publisher": "Nintendo",
-   "firstParty": true,
-   "cover": "images/covers/the-world-ends-with-you-final-remix.webp",
-   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/The-World-Ends-With-You-Final-Remix-1325998.html",
-   "coverType": "box",
-   "year": 2018,
-   "notes": "Released 2018"
   },
   {
    "id": "xenoblade-chronicles-2",
